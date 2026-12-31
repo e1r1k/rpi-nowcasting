@@ -22,7 +22,7 @@ SOldering iron: https://www.kjell.com/no/produkter/elektro-og-verktoy/verktoy/lo
 
 First, for any display bigger than 32x64, the e-pad must be soldered to the 8-pad on the Adafruit matrix bonnet: 
 
-<img width="1908" height="4032" alt="20261231_105548" src="https://github.com/user-attachments/assets/2135c16a-4764-474e-8066-fc8ff32e899c" />
+<img width="1908" height="1558" alt="20261231_105548" src="https://github.com/user-attachments/assets/aed6ee6f-0010-42b4-9e27-c1a4caf38792" />
 
 Next, connect the Adafruit RGB Matrix Bonnet to the Pi Zero. The bonnet should be oriented so that it sits directly above the Pi card:
 
