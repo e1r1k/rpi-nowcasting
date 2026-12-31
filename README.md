@@ -32,7 +32,7 @@ Next, connect them to the RGB Matrix  board through the port on the Adafruit bon
 
 <img width="1908" height="1904" alt="20261231_103450" src="https://github.com/user-attachments/assets/d3a82c43-24e1-43ad-8e2c-972b7bb3f00c" />
 
-Finally, power the RGB Metrix board externally. This can be done through the rPi 5v input/adafruit bonnet output, but i chose to do this externally using an adjustable PSU.
+Finally, power the RGB Matrix board externally. This can be done through the rPi 5v input/adafruit bonnet output, but i chose to do this externally using an adjustable PSU.
 The most important thing is that voltage is limited to 5v so it doesn't fry. An allowed amperage of 3-4 is recommended, but for this project specifically it usually only draws around
 1.5A at most.
 
