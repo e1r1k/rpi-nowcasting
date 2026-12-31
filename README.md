@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/75d850bc-8873-431d-9e11-432968b7627f
+
 ### Introduction
 
 One of my goals for 2027 is to learn more about hardware, circuits, and linux, and Raspberry Pi projects seem like a fun way to do this. 
@@ -70,10 +74,7 @@ https://github.com/user-attachments/assets/56cd7e0e-ed3e-432b-be28-ad24eb86cb7b
 
 ## Drawing on display: TODO
 
-
-
-Uploading 20261231_113047-ezgif.com-crop-video.mp4…
-
+https://github.com/user-attachments/assets/ebb3e010-72ed-4101-881f-15bd59e1eff9
 
 
 https://github.com/user-attachments/assets/322bdf46-09bb-4705-bba7-78be758d49fb
