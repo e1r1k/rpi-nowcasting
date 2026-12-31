@@ -1,8 +1,8 @@
 ### Introduction
 
 One of my goals for 2027 is to learn more about hardware, circuits, and linux, and Raspberry Pi projects seem like a fun way to do this. 
-I saw some RGB LED matrix board ads online, and these seem like a great introduction since there's minimal circuitry but potential to create some advanced 
-projects. 
+I saw some RGB LED matrix board ads online, and these seem like a great introduction since there's minimal circuitry but potential to create some cool 
+and advanced projects. 
 
 ### Hardware
 
@@ -14,7 +14,7 @@ Waveshare 40x80 RGB LED Matrix: https://www.electrokit.com/en/fullfargs-panel-4m
 
 FNIRSI DPS-150 Adjustable PSU: https://mrsmart.no/programmerbar-laboratoriestromforsyning-30v-5a-150w-id1192
 
-SOldering iron: https://www.kjell.com/no/produkter/elektro-og-verktoy/verktoy/lodding/loddebolter/luxorparts-loddeboltsett-30-w-p40060?srsltid=AY6E961rOGL32OFK0J9vhZ6Z7AUWb4oYUZf18S_CJbRunSxW-fCQInr8EaA
+Soldering iron: https://www.kjell.com/no/produkter/elektro-og-verktoy/verktoy/lodding/loddebolter/luxorparts-loddeboltsett-30-w-p40060?srsltid=AY6E961rOGL32OFK0J9vhZ6Z7AUWb4oYUZf18S_CJbRunSxW-fCQInr8EaA
 
 ### Setup:
 
