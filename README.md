@@ -22,15 +22,15 @@ SOldering iron: https://www.kjell.com/no/produkter/elektro-og-verktoy/verktoy/lo
 
 First, for any display bigger than 32x64, the e-pad must be soldered to the 8-pad on the Adafruit matrix bonnet: 
 
-<img width="1080"  alt="20261231_105548" src="https://github.com/user-attachments/assets/2135c16a-4764-474e-8066-fc8ff32e899c" />
+<img width="1908" height="4032" alt="20261231_105548" src="https://github.com/user-attachments/assets/2135c16a-4764-474e-8066-fc8ff32e899c" />
 
 Next, connect the Adafruit RGB Matrix Bonnet to the Pi Zero. The bonnet should be oriented so that it sits directly above the Pi card:
 
-<img width="1080" height="1897" alt="20261231_103158" src="https://github.com/user-attachments/assets/4d3611c4-0f9d-40bd-97eb-9c603b5ab8b5" /> <img width="1908" height="1922" alt="20261231_103217" src="https://github.com/user-attachments/assets/3525ec17-29c3-449b-bc4c-90bc81882de1" />
+<img width="1908" height="1897" alt="20261231_103158" src="https://github.com/user-attachments/assets/4d3611c4-0f9d-40bd-97eb-9c603b5ab8b5" /> <img width="1908" height="1922" alt="20261231_103217" src="https://github.com/user-attachments/assets/3525ec17-29c3-449b-bc4c-90bc81882de1" />
 
 Next, connect them to the RGB Matrix  board through the port on the Adafruit bonnet:
 
-<img width="1080" height="1904" alt="20261231_103450" src="https://github.com/user-attachments/assets/d3a82c43-24e1-43ad-8e2c-972b7bb3f00c" />
+<img width="1908" height="1904" alt="20261231_103450" src="https://github.com/user-attachments/assets/d3a82c43-24e1-43ad-8e2c-972b7bb3f00c" />
 
 Finally, power the RGB Metrix board externally. This can be done through the rPi 5v input/adafruit bonnet output, but i chose to do this externally using an adjustable PSU.
 The most important thing is that supply is limited to 5v so it doesn't fry. An allowed amperage of 3-4 is recommended, but for this project specifically it usually only draws around
@@ -77,9 +77,5 @@ Uploading 20261231_113047-ezgif.com-crop-video.mp4…
 
 
 https://github.com/user-attachments/assets/322bdf46-09bb-4705-bba7-78be758d49fb
-
-
-
-
 
 
